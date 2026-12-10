@@ -20,9 +20,5 @@ public class nbvghjk {
     }
 
     public static void main(String[] args) {
-        BankAccount acc = new BankAccount(5000);
-        acc.deposit(2000);
-        acc.withdraw(3000);
-        acc.showBalance();
     }
 }
