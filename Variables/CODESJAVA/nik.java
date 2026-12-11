@@ -1,4 +1,4 @@
-public class  yakunapu {
+public class  nik {
 
     public static void main(String[] args) {
 

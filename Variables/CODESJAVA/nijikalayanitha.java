@@ -1,4 +1,4 @@
-public class  nijikalaya {
+public class  nijikalayanitha {
 
     public static void main(String[] args) {
 
